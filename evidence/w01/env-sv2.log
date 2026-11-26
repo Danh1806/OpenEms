@@ -1,0 +1,49 @@
+=== DATE ===
+2026-11-26T17:57:51+07:00
+=== OS & KERNEL ===
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+Linux DESKTOP-9MVRQ90 6.18.54.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct  6 19:13:07 UTC 2026 x86_64 GNU/Linux
+=== JAVA ===
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-26.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)
+JAVA_HOME=$JAVA_HOME
+=== NODE & NPM ===
+v22.23.5
+10.9.9
+=== PYTHON ===
+Python 3.14.4
+=== OPENEMS GIT BASELINE ===
+2026.10.0
+6ac330dbc6dd1dc404efa0b212c95cad462140d7
+=== LOCALHOST CHECK ===
+::1             localhost
+No OpenEMS/UI ports currently listening (expected when stopped)
+=== STUDY REPO TREE ===
+/home/anhphan/openems-study
+/home/anhphan/openems-study/README.md
+/home/anhphan/openems-study/docs
+/home/anhphan/openems-study/docs/e2e-mapping.md
+/home/anhphan/openems-study/docs/environment-sv2.md
+/home/anhphan/openems-study/docs/trace-ui.md
+/home/anhphan/openems-study/docs/ui-api-trace.md
+/home/anhphan/openems-study/docs/ui-direct-setup.md
+/home/anhphan/openems-study/evidence
+/home/anhphan/openems-study/evidence/w01
+/home/anhphan/openems-study/evidence/w01/env-sv2.log
+/home/anhphan/openems-study/evidence/w02
+/home/anhphan/openems-study/evidence/w03
+/home/anhphan/openems-study/evidence/w04
+/home/anhphan/openems-study/evidence/w05
+/home/anhphan/openems-study/evidence/w06
+/home/anhphan/openems-study/evidence/w07
+/home/anhphan/openems-study/evidence/w08
+/home/anhphan/openems-study/reports
+/home/anhphan/openems-study/reports/final-report.md
+/home/anhphan/openems-study/reports/integration-tests.md
+/home/anhphan/openems-study/test-data
+/home/anhphan/openems-study/test-data/modbus-fixture.md
+/home/anhphan/openems-study/test-data/virtual_meter.py
