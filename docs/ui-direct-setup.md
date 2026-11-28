@@ -15,7 +15,7 @@ cd ~/openems/ui
 npm ci
 ```
 
-2. Khởi chạy OpenEMS Edge (cổng Web Console `8080`, WebSocket UI `8075`) và ghi log bằng chứng:
+2. Khởi chạy OpenEMS Edge (cổng Web Console `8080`, WebSocket UI `8075`):
 ```bash
 cd ~/openems
 java -jar build/openems-edge.jar 2>&1 | tee ~/openems-study/evidence/w02/edge-simulator.log
@@ -27,22 +27,23 @@ cd ~/openems/ui
 npx ng serve -c openems-edge-dev
 ```
 - **Kết quả biên dịch dev:** `Application bundle generation complete. [9.978 seconds]`
-- **URL truy cập:** `http://localhost:4200/` (hiển thị live dashboard tại `http://localhost:4200/device/0/live`).
+- **URL truy cập:** `http://localhost:4200/` (hiển thị footer `OpenEMS | Version 2026.10.0`).
 
-## 2. Cấu hình Simulator trên Web Console (`configMgr`)
-- `ctrlApiWebsocket0` (**Controller Api Websocket**): cổng `8075`, bật `Is enabled?`.
-- `scheduler0` (**Scheduler All Alphabetically**): bật `Is enabled?`.
-- `datasource0` (**Simulator Datasource: Single Direct**): giá trị đầu vào `2000` W (đổi sang `4500` W khi test).
-- `meter0` (**Simulator GridMeter Acting**): `Datasource-ID = datasource0`.
-- `ctrlDebugLog0` (**Controller Debug Log**): thêm `_sum/GridActivePower` và `meter0/ActivePower` vào `Additional Channels`.
+## 2. Cấu hình Simulator mẫu & Luồng dữ liệu quan sát
+- **Luồng dữ liệu:** `Simulator GridMeter` (`meter0/ActivePower`) → `_sum/GridActivePower` & `_sum/ConsumptionActivePower` → OpenEMS Edge WebSocket (`:8075`, JSON-RPC) → Angular UI (`LIVE / Energiemonitor`).
+- **Thành phần Edge kích hoạt:** Simulator Meter (`meter0`), `Simulator Datasource: Single Direct` (`datasource0`), `Scheduler All Alphabetically` (`scheduler0`), `Controller Debug Log` (`ctrlDebugLog0`).
 
-## 3. Kết quả kiểm thử đổi Input (Gate G1)
-| Bước | Cấu hình `datasource0` | Log `ctrlDebugLog0` (`edge-simulator.log`) | Hiển thị Angular UI (`Energiemonitor`) | Bằng chứng |
-| :--- | :--- | :--- | :--- | :--- |
-| Trước khi đổi | `2000` W | `_sum[State:Ok Grid:2000 W Consumption:2000 W]` | `2.0 kW` | `evidence/w02/ui-before.png` |
-| Sau khi đổi | `4500` W | `_sum[State:Ok Grid:4500 W Consumption:4500 W]` | `4.5 kW` | `evidence/w02/ui-after.png` |
+## 3. Đối chiếu Expected vs Actual (Đổi Input Simulator → UI)
+| Kịch bản | Input trên Edge (`configMgr`) | Expected trên UI (`LIVE`) | Actual trên UI (`LIVE`) | Bằng chứng | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Trạng thái ban đầu (Before) | `ActivePower = 2000 W` | `Netz (Bezug): 2 kW`, `Verbrauch: 2 kW`, `Einspeisung: 0 kW` | `Bezug: 2 kW`, `Verbrauch: 2 kW`, `Einspeisung: 0 kW`, `Autarkie: 0 %` | `evidence/w02/ui-before-2kw.png` | PASS |
+| Sau khi đổi Input (After) | `ActivePower = 4500 W` | `Netz (Bezug): 4,5 kW`, `Verbrauch: 4,5 kW`, `Einspeisung: 0 kW` | `Bezug: 4,5 kW`, `Verbrauch: 4,5 kW`, `Einspeisung: 0 kW`, `Autarkie: 0 %` | `evidence/w02/ui-after-4.5kw.png` | PASS |
 
-## 4. Bằng chứng đính kèm
+## 4. Ghi chú sự cố đã phát hiện & xử lý
+- Ban đầu Terminal Edge ghi nhận cảnh báo `[_cycle] WARN There are no Schedulers configured` do chưa tạo `Scheduler All Alphabetically`. Đã bổ sung `scheduler0` và `ctrlDebugLog0` để log Edge ghi nhận đầy đủ giá trị chu kỳ đối chiếu với UI.
+
+## 5. Bằng chứng đính kèm
+- `evidence/w02/ui-serve.png`
+- `evidence/w02/ui-before-2kw.png`
+- `evidence/w02/ui-after-4.5kw.png`
 - `evidence/w02/edge-simulator.log`
-- `evidence/w02/ui-before.png`
-- `evidence/w02/ui-after.png`
