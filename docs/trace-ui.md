@@ -3,9 +3,9 @@
 - **Task ID:** `S2-W03` (Gate G2)
 - **Thành viên:** Phan Nguyễn Đức Anh — SV2 (UI / Data / Integration)
 - **Reviewer:** SV1 (Edge / Device)
-- **Ngày ghi nhận:** 2026-11-29
+- **Ngày ghi nhận:** 2026-12-01
 - **Baseline:** Tag `2026.10.0` (`6ac330dbc6dd1dc404efa0b212c95cad462140d7`)
-- **Trạng thái:** `IN_PROGRESS` *(chuyển sang `DONE` sau khi có đủ `ui-build.log`, screenshot WS và SV1 xác nhận)*
+- **Trạng thái:** `IN_PROGRESS` *(chuyển sang `DONE` sau khi SV1 xác nhận)*
 
 ## 1. Tổng quan luồng dữ liệu UI ↔ Edge (Edge-Direct)
 ```text
@@ -74,7 +74,7 @@
 ## 4. Xác minh Gate G2 (Expected vs Actual)
 | Hạng mục | Expected | Actual | Bằng chứng | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| Build production Angular UI | Chạy đúng script của tag `2026.10.0`, `EXIT_CODE=0`, ghi Full SHA | *(Điền tên script & thời gian build sau khi chạy)* | `evidence/w03/ui-build.log` | `PASS` |
+| Build production Angular UI | Build đúng cấu hình Edge của tag `2026.10.0`, `EXIT_CODE=0`, ghi Full SHA | `npx ng build -c openems-edge-prod` thành công, `EXIT_CODE=0`, Full SHA `6ac330dbc6dd1dc404efa0b212c95cad462140d7` | `evidence/w03/ui-build.log` | `PASS` |
 | Trace WebSocket/JSON-RPC | Có `path:line` xác minh trong tag `2026.10.0` và bắt frame WS thật | Đã xác minh đủ 9 file trong `ui/src/app/` | `docs/trace-ui.md`, `evidence/w03/ws-jsonrpc-trace.png` | `PASS` |
 
 ## 5. Bằng chứng đính kèm

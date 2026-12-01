@@ -1,12 +1,77 @@
 === TIMESTAMP ===
-2026-12-01T10:34:18+07:00
+2026-12-01T11:43:30+07:00
 === GIT BASELINE ===
 2026.10.0
 6ac330dbc6dd1dc404efa0b212c95cad462140d7
-=== COMMAND: npm run build-openems-edge ===
-npm error Missing script: "build-openems-edge"
-npm error
-npm error To see a list of scripts, run:
-npm error   npm run
-npm error A complete log of this run can be found in: /home/anhphan/.npm/_logs/2026-12-01T03_34_18_149Z-debug-0.log
-=== EXIT_CODE=1 ===
+=== COMMAND: npx ng build -c openems-edge-prod ===
+❯ Building...
+✔ Building...
+Initial chunk files | Names                 |  Raw size
+chunk-J3LQ6ONW.js   | -                     |   4.32 MB | 
+polyfills.js        | polyfills             |   1.09 MB | 
+chunk-EWYWPF76.js   | -                     | 891.02 kB | 
+main.js             | main                  | 824.93 kB | 
+chunk-TUBEPDSD.js   | -                     | 151.38 kB | 
+chunk-TOFCJ6DW.js   | -                     | 129.35 kB | 
+chunk-EG7CSXKJ.js   | -                     |  67.14 kB | 
+chunk-DSIW4NU4.js   | -                     |  51.49 kB | 
+chunk-H7J2WU2S.js   | -                     |  28.85 kB | 
+chunk-YCUJFBMU.js   | -                     |  26.81 kB | 
+chunk-XZIU2YNX.js   | -                     |  24.26 kB | 
+chunk-FTVISPW3.js   | -                     |  19.98 kB | 
+chunk-43YJ6BW6.js   | -                     |  19.41 kB | 
+chunk-6LDKVSEN.js   | -                     |  19.39 kB | 
+chunk-RERSD47F.js   | -                     |  18.09 kB | 
+chunk-CCA445R4.js   | -                     |  13.26 kB | 
+chunk-KAFXBLEY.js   | -                     |  12.04 kB | 
+chunk-I2FKREBH.js   | -                     |  10.47 kB | 
+chunk-3REIQ2G3.js   | -                     |  10.09 kB | 
+chunk-U7P4FC7Z.js   | -                     |   9.54 kB | 
+chunk-MU3OZFEZ.js   | -                     |   8.42 kB | 
+chunk-K74F4H3I.js   | -                     |   8.40 kB | 
+chunk-EY63PQM5.js   | -                     |   8.25 kB | 
+chunk-EZL5WPHP.js   | -                     |   7.88 kB | 
+chunk-MVO76ESZ.js   | -                     |   6.66 kB | 
+chunk-KIH72NW7.js   | -                     |   5.47 kB | 
+chunk-LQDHQZEX.js   | -                     |   5.21 kB | 
+chunk-M6OBOQ4E.js   | -                     |   5.07 kB | 
+chunk-G7BZPMIM.js   | -                     |   4.93 kB | 
+chunk-HJELHWI7.js   | -                     |   4.21 kB | 
+chunk-AGHXER6G.js   | -                     |   3.42 kB | 
+chunk-QMIOFL7S.js   | -                     |   2.80 kB | 
+chunk-EMUQD4SV.js   | -                     |   2.75 kB | 
+chunk-DWET25KW.js   | -                     |   2.26 kB | 
+chunk-CBVSXVEN.js   | -                     |   2.13 kB | 
+chunk-BGAEMROJ.js   | -                     |   1.66 kB | 
+chunk-7AIAZ3D2.js   | -                     |   1.51 kB | 
+chunk-HHO3HH2J.js   | -                     |   1.41 kB | 
+chunk-BFYOOCWJ.js   | -                     |   1.39 kB | 
+chunk-BKFGLMFK.js   | -                     |   1.36 kB | 
+chunk-HUINRW4W.js   | -                     | 501 bytes | 
+chunk-MLKMAO6G.js   | -                     | 384 bytes | 
+
+                    | Initial total         |   7.82 MB
+
+Lazy chunk files    | Names                 |  Raw size
+chunk-UGYXED7R.js   | -                     | 148.89 kB | 
+chunk-LPBPU3NC.js   | ion-datetime_3-entry  | 125.94 kB | 
+chunk-S4DBB4EQ.js   | ion-modal-entry       |  84.74 kB | 
+chunk-ZGDB32U4.js   | ion-item_8-entry      |  65.37 kB | 
+chunk-NZDMSF4A.js   | ion-app_8-entry       |  64.02 kB | 
+chunk-BEVX6WEY.js   | ion-select_3-entry    |  57.23 kB | 
+chunk-RKPGJIBS.js   | ion-textarea-entry    |  53.30 kB | 
+chunk-AKJACTQ2.js   | ion-input-entry       |  49.10 kB | 
+chunk-F6QQWRHI.js   | ion-popover-entry     |  48.88 kB | 
+chunk-WQY3H5OT.js   | ion-alert-entry       |  45.21 kB | 
+chunk-4OXB5HW3.js   | ion-range-entry       |  43.08 kB | 
+chunk-2NKSCZSS.js   | ion-refresher_2-entry |  39.80 kB | 
+chunk-WBCOK7NT.js   | ion-segment_2-entry   |  38.67 kB | 
+chunk-55MQYDBW.js   | ion-button_2-entry    |  35.95 kB | 
+chunk-DFFTT7GS.js   | system-component      |  35.36 kB | 
+...and 98 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [11.022 seconds] - 2026-12-01T04:43:43.154Z
+
+Output location: /home/anhphan/openems/ui/target
+
+=== EXIT_CODE=0 ===
