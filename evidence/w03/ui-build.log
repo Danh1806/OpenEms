@@ -1,0 +1,12 @@
+=== TIMESTAMP ===
+2026-12-01T10:34:18+07:00
+=== GIT BASELINE ===
+2026.10.0
+6ac330dbc6dd1dc404efa0b212c95cad462140d7
+=== COMMAND: npm run build-openems-edge ===
+npm error Missing script: "build-openems-edge"
+npm error
+npm error To see a list of scripts, run:
+npm error   npm run
+npm error A complete log of this run can be found in: /home/anhphan/.npm/_logs/2026-12-01T03_34_18_149Z-debug-0.log
+=== EXIT_CODE=1 ===
