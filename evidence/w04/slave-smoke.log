@@ -1,0 +1,3 @@
+[VIRTUAL METER] Listening on 127.0.0.1:8502 | Unit-ID=1 | Mode=nominal
+[DATA] {'voltage': 220.0, 'current': 10.0, 'power': 2200.0, 'freq': 50.0}
+[INFO] Nhấn Ctrl+C để mô phỏng kịch bản OFFLINE / TIMEOUT.
